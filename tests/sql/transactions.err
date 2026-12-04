@@ -1,0 +1,19 @@
+Parse error near line 33: no such table: acct
+Parse error near line 35: no such table: extra
+Runtime error near line 42: UNIQUE constraint failed: acct.owner (19)
+Runtime error near line 43: UNIQUE constraint failed: acct.owner (19)
+Runtime error near line 74: cannot commit - no transaction is active
+Runtime error near line 75: cannot commit - no transaction is active
+Runtime error near line 76: cannot rollback - no transaction is active
+Runtime error near line 78: cannot start a transaction within a transaction
+Runtime error near line 79: cannot start a transaction within a transaction
+Runtime error near line 82: cannot commit - no transaction is active
+Parse error near line 85: near "exclusive": syntax error
+  begin immediate exclusive;
+                  ^--- error here
+Parse error near line 86: near "foo": syntax error
+  begin foo;
+        ^--- error here
+Parse error near line 87: near "foo": syntax error
+  commit foo;
+         ^--- error here

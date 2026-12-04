@@ -1,0 +1,78 @@
+CREATE TABLE people(id integer primary key, name text not null, city text, age int, email text unique);
+CREATE INDEX people_city on people(city, name);
+CREATE TABLE notes(id integer primary key autoincrement, person int, body, weight real, raw blob);
+CREATE TABLE counters(name text primary key, n int default 0);
+CREATE TABLE big(id integer primary key, n int, pad text);
+CREATE INDEX big_n2 on big(n, id);
+big_n2                       sqlite_autoindex_counters_1
+people_city                  sqlite_autoindex_people_1  
+1|person 1|Lima|21|p1@example.com
+2|person 2|Pune|22|p2@example.com
+3|person 3||23|p3@example.com
+4|person 4|Oslo|24|p4@example.com
+5|person 5|Rome|26|p5@example.com
+6|person 6|Pune|26|p6@example.com
+10|person 10|Rome|31|p10@example.com
+11|person 11||31|p11@example.com
+12|person 12|Oslo|32|p12@example.com
+13|person 13|Lima|33|p13@example.com
+14|person 14|Pune|34|p14@example.com
+15|person 15|Rome|36|p15@example.com
+16|person 16|Oslo|36|p16@example.com
+17|person 17|Lima|37|p17@example.com
+18|person 18|Pune|38|p18@example.com
+19|person 19||39|p19@example.com
+20|person 20|Rome|41|p20@example.com
+21|person 21|Lima|41|p21@example.com
+22|person 22|Pune|42|p22@example.com
+23|person 23||43|p23@example.com
+24|person 24|Oslo|44|p24@example.com
+25|person 25|Rome|46|p25@example.com
+26|person 26|Pune|46|p26@example.com
+27|person 27||47|p27@example.com
+28|person 28|Oslo|48|p28@example.com
+29|person 29|Lima|49|p29@example.com
+30|person 30|Rome|51|p30@example.com
+31|person 31||51|p31@example.com
+32|person 32|Oslo|52|p32@example.com
+33|person 33|Lima|53|p33@example.com
+34|person 34|Pune|54|p34@example.com
+35|person 35|Rome|56|p35@example.com
+36|person 36|Oslo|56|p36@example.com
+37|person 37|Lima|57|p37@example.com
+38|person 38|Pune|58|p38@example.com
+39|person 39||59|p39@example.com
+40|person 40|Rome|61|p40@example.com
+person 12
+person 16
+person 24
+person 28
+person 32
+person 36
+person 4
+|7|293
+Lima|7|291
+Oslo|7|292
+Pune|8|320
+Rome|8|348
+17
+1|1|first|1.5|
+2|2||-0.25|
+3|3|third|1.0e+300|
+5|5|after the rewrite||
+person 1|first
+person 2|
+person 3|third
+person 5|after the rewrite
+a|6
+b|1
+280|1|280
+35|pad 35 pad 35 pad 35 
+36|pad 36 pad 36 pad 36 
+37|pad 37 pad 37 pad 37 
+132|pad 132 pad 132 pad 132 
+133|pad 133 pad 133 pad 133 
+134|pad 134 pad 134 pad 134 
+229|pad 229 pad 229 pad 229 
+230|pad 230 pad 230 pad 230 
+231|pad 231 pad 231 pad 231 

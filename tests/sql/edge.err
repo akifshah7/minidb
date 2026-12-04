@@ -1,0 +1,57 @@
+Parse error near line 5: no such column: nope
+  éééééééééééééééééééééé' || nope || 'éééééééééé
+                                     error here ---^
+Parse error near line 6: no such column: nope_column
+  r far to the right of the visible window ......', nope_column, 'and then some 
+                                      error here ---^
+Parse error near line 22: unrecognized token: "1e"
+  select 0x7fffffffffffffff, 0x8000000000000000, 1e, 2;
+                                   error here ---^
+Parse error near line 23: unrecognized token: "0x"
+  select 0x;
+         ^--- error here
+Parse error near line 24: near ".": syntax error
+  select 1.e5, .5e1, 1e+2, 1E-2, 5 . 5;
+                     error here ---^
+Parse error near line 26: near ";": syntax error
+  select 1 where;
+                ^--- error here
+Parse error near line 27: near "2": syntax error
+  select 1 2;
+           ^--- error here
+Parse error near line 28: near ";": syntax error
+  select 1 from;
+               ^--- error here
+Parse error near line 29: near ";": syntax error
+  insert into kw values;
+                       ^--- error here
+Parse error near line 30: near ";": syntax error
+  update kw set;
+               ^--- error here
+Parse error near line 31: near "kw": syntax error
+  delete kw;
+         ^--- error here
+Parse error near line 32: near "(": syntax error
+  create table (a);
+               ^--- error here
+Parse error near line 33: near ";": syntax error
+  create table z;
+                ^--- error here
+Parse error near line 34: near ")": syntax error
+  create table z ();
+                  ^--- error here
+Parse error near line 35: near ")": syntax error
+  create table z (a,);
+                    ^--- error here
+Parse error near line 36: near "z": syntax error
+  drop z;
+       ^--- error here
+Parse error near line 37: near ";": syntax error
+  select * from kw where key = ;
+                 error here ---^
+Parse error near line 38: near "frm": syntax error
+  select * frm kw;
+           ^--- error here
+Parse error near line 39: unrecognized token: "'unterminated"
+  select 'unterminated
+         ^--- error here

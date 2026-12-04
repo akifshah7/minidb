@@ -1,0 +1,4 @@
+Parse error near line 54: no such table: nope
+Parse error near line 55: no such column: nope
+  explain query plan select nope from t;
+              error here ---^

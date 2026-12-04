@@ -1,0 +1,37 @@
+1|ann|70
+2|bob|80
+3|cy|0
+1|ann|70
+2|bob|80
+3|cy|0
+3|9
+1|ann|70
+2|bob|80
+3|cy|0
+bob
+ann
+bob
+1|2
+3
+QUERY PLAN
+`--SEARCH acct USING INDEX acct_bal (bal=?)
+1|ann
+2|bob
+3|cy
+4|eve
+1|ann
+2|bob
+3|cy
+4|eve
+0
+1|new|1
+4|4
+1|a
+2|b
+3|e
+1|a
+2|b
+3|e
+5|g
+still inside
+4

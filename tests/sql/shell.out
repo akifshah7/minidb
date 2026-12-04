@@ -1,0 +1,23 @@
+My Table  t1        t2      
+CREATE TABLE t2(a int, b text);
+CREATE TABLE t1(x);
+CREATE TABLE IF NOT EXISTS "My Table" (
+  id INTEGER PRIMARY KEY, -- the key
+  "full name" TEXT /* with a comment */
+);
+CREATE TABLE t1(x);
+CREATE TABLE t2(a int, b text);
+CREATE TABLE t1(x);
+t1  t2
+1|semi;colon
+2|multi
+line
+1|semi;colon
+a|B!|a + 1|a+1|b|'lit'|NULL|a|b
+1|semi;colon|2|2|semi;colon|lit||1|semi;colon
+a|+a|"zzz"|x
+2|2|zzz|2
+1
+2
+4
+1|Ada L

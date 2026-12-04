@@ -1,0 +1,44 @@
+Runtime error near line 3: UNIQUE constraint failed: t.a (19)
+Runtime error near line 4: NOT NULL constraint failed: t.b (19)
+Runtime error near line 5: UNIQUE constraint failed: t.c (19)
+Runtime error near line 6: datatype mismatch (20)
+Runtime error near line 7: datatype mismatch (20)
+Runtime error near line 8: NOT NULL constraint failed: t.b (19)
+Runtime error near line 9: datatype mismatch (20)
+Parse error near line 11: table t has 3 columns but 2 values were supplied
+Parse error near line 12: 3 values for 2 columns
+Parse error near line 13: all VALUES must have the same number of terms
+Parse error near line 14: table t has no column named q
+Parse error near line 15: no such table: nope
+Runtime error near line 16: NOT NULL constraint failed: t.b (19)
+Runtime error near line 17: UNIQUE constraint failed: t.c (19)
+Runtime error near line 19: UNIQUE constraint failed: t.c (19)
+Runtime error near line 20: NOT NULL constraint failed: t.b (19)
+Runtime error near line 21: datatype mismatch (20)
+Runtime error near line 22: datatype mismatch (20)
+Runtime error near line 23: UNIQUE constraint failed: t.a (19)
+Runtime error near line 24: UNIQUE constraint failed: t.c (19)
+Parse error near line 28: no such table: nope
+Parse error near line 29: no such table: nope
+Parse error near line 30: no such table: nope
+Parse error near line 31: no such table: nope
+Parse error near line 32: table t already exists
+  CREATE TABLE t (x);
+               ^--- error here
+Parse error near line 33: duplicate column name: A
+Parse error near line 34: table "d" has more than one primary key
+Parse error near line 35: table "d" has more than one primary key
+Parse error near line 36: AUTOINCREMENT is only allowed on an INTEGER PRIMARY KEY
+Parse error near line 37: default value of column [a] is not constant
+Runtime error near line 40: UNIQUE constraint failed: u.a, u.b (19)
+Runtime error near line 41: UNIQUE constraint failed: u.a, u.b (19)
+Parse error near line 43: no such table: t
+Parse error near line 44: no tables specified
+Runtime error near line 45: datatype mismatch (20)
+Runtime error near line 46: datatype mismatch (20)
+Runtime error near line 47: datatype mismatch (20)
+Runtime error near line 48: integer overflow
+Runtime error near line 51: UNIQUE constraint failed: k.name (19)
+Runtime error near line 52: NOT NULL constraint failed: k.n (19)
+Runtime error near line 68: UNIQUE constraint failed: cpk.a, cpk.b (19)
+Runtime error near line 72: UNIQUE constraint failed: tpk.id (19)

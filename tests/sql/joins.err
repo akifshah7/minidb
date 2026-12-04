@@ -1,0 +1,12 @@
+Parse error near line 67: cannot join using column x - column not present in both tables
+Parse error near line 68: cannot join using column nope - column not present in both tables
+Parse error near line 69: ambiguous column name: k
+  select k from a join b on a.k = b.k;
+         ^--- error here
+Parse error near line 70: no such table: nope
+Parse error near line 71: no such column: nope
+Parse error near line 72: no such column: c.k
+Parse error near line 73: ambiguous column name: main.a.k
+  select * from a, a;
+         ^--- error here
+Parse error near line 75: no such table: nope

@@ -1,0 +1,28 @@
+1|Ada|36|ada@example.com
+2|Grace|45|grace@example.com
+3|Linus|28|
+10|Ken|52|ken@example.com
+11|Dennis||
+Ken|52
+Grace|45
+Ada|36
+Dennis
+11|Dennis
+10|Ken
+3|Linus
+1|Ada|37|ada@example.com
+2|Grace|45|grace@example.com
+3|Linus|28|
+10|Ken|52|ken@example.com
+11|Dennis|30|dmr@example.com
+1|Ada|37
+2|Grace|45
+10|Ken|52
+KEN
+GRACE
+ADA
+1|first again
+||1
+1|x|2
+2|hello world|3|3.5
+3

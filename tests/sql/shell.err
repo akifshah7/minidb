@@ -1,0 +1,2 @@
+Error: unknown command or invalid arguments:  "foo". Enter ".help" for help
+Parse error near line 29: no such table: nope
